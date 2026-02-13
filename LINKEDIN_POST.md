@@ -40,6 +40,6 @@ model = Sequential([
 Building this project helped me understand the complete pipeline of a Computer Vision application—from data preprocessing and model training to real-time deployment using OpenCV.
 
 Check out the code on my GitHub! 👇
-[Link to your GitHub Repository]
+https://github.com/jeeva5655/Emotion-DL-
 
 #DeepLearning #ComputerVision #TensorFlow #Keras #OpenCV #Python #AI #MachineLearning #ArtificialIntelligence #Coding #Project
